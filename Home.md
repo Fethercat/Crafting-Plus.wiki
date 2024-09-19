@@ -1,1 +1,1 @@
-Welcome to the Crafting-Plus wiki!
+Welcome to the Crafting-Plus wiki! To read more about this mod, navigate to the sidebar, "Crafting" section.
